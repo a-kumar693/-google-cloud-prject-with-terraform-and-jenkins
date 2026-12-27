@@ -16,9 +16,6 @@ sudo apt update && sudo apt install terraform
 
 - On VM first hit this command:  ```which terraform```
 
-![Screenshot 2025-03-09 211139](https://github.com/user-attachments/assets/6aa89356-4568-4d01-84bd-3a7359fac2a5)
-
-
 **2. Create ```GCP IAM Service Account Credentails``` & Provide on ```GCP Credentails``` as (secret file)**
 
 **2.1. Also ```Provide GCP Account ID``` on ```Jenkins Credentails``` as (secret text)**
@@ -79,8 +76,6 @@ pipeline {
 **3. Terraform Destroy**
 
 - Runs only if ACTION == ```destroy```.
-
-![Screenshot 2025-03-09 214118](https://github.com/user-attachments/assets/c774e776-5373-4d66-8204-e223d9ee260e)
 
 # How to Use It
 
