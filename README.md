@@ -34,7 +34,7 @@ pipeline {
     stages {
         stage('Checkout Code') {
             steps {
-                git branch: 'main', url: 'https://github.com/vijaygiduthuri/test-repo.git'
+                git branch: 'main', url: 'https://github.com/a-kumar693/-google-cloud-prject-with-terraform-and-jenkins.git'
             }
         }
         stage('Terraform Init') {
